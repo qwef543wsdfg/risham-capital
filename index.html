@@ -65,8 +65,9 @@
             <!-- Nav Menu Wrapper -->
             <div class="nav-menu" id="nav-menu" aria-label="Mobile navigation panel">
                 <nav class="topnav" aria-label="Primary navigation">
+                    <a href="index.html" style="color: var(--text);">Home</a>
                     <a href="about.html">About</a>
-                    <a href="#opportunities">Opportunities</a>
+                    <a href="opportunities.html">Opportunities</a>
                     <a href="#services">Services</a>
                     <a href="#insights">Blogs</a>
                     <a href="#trust">Trust</a>
@@ -96,7 +97,7 @@
                         allocation.</p>
 
                     <div class="hero-actions">
-                        <a class="primary-btn" href="#opportunities">Explore Opportunities</a>
+                        <a class="primary-btn" href="opportunities.html">Explore Opportunities</a>
                     </div>
 
                     <div id="hero-metrics" class="hero-metrics" aria-label="Key platform metrics"></div>
@@ -132,32 +133,22 @@
                         <span class="eyebrow">Deal Flow</span>
                         <h2>Investment Opportunities</h2>
                     </div>
-                    <p></p>
+                    <p>Choose the right opportunity view without overloading the home page.</p>
                 </div>
 
-                <div class="opportunities-subsection">
-                    <h3 class="subsection-title">Companies We Are Working With</h3>
-                    <div id="portfolio-grid" class="card-grid card-grid-3"></div>
-                </div>
-
-                <div class="opportunities-subsection" style="margin-top: 64px;">
-                    <h3 class="subsection-title">Other Market Opportunities</h3>
-                    <div class="filters-row" style="margin-top: 24px;">
-                        <label class="input-chip">
-                            <i class="fas fa-search"></i>
-                            <input id="search-opportunities" type="search"
-                                placeholder="Search by company, type, or sector">
-                        </label>
-                        <select id="filter-opportunities" class="select-chip" aria-label="Filter opportunities by type">
-                            <option value="all">All Types</option>
-                        </select>
-                    </div>
-
-                    <div id="opportunity-grid" class="card-grid card-grid-3"></div>
-                    <div id="opportunity-actions" style="text-align: center; margin-top: 36px; display: none;">
-                        <button id="load-more-opportunities" class="ghost-btn" type="button"
-                            style="padding: 14px 28px;">Load More Opportunities</button>
-                    </div>
+                <div class="opportunity-chooser-grid">
+                    <a class="opportunity-chooser-card" href="companies-we-work-with.html">
+                        <span class="badge">Option 1</span>
+                        <h3>Companies We Work With</h3>
+                        <p>View partner and portfolio companies in a dedicated page with clear details.</p>
+                        <span class="link-btn" aria-hidden="true">Open Page</span>
+                    </a>
+                    <a class="opportunity-chooser-card" href="other-companies.html">
+                        <span class="badge alt">Option 2</span>
+                        <h3>Other Companies Details</h3>
+                        <p>Browse additional market opportunities with filters and search in a separate page.</p>
+                        <span class="link-btn" aria-hidden="true">Open Page</span>
+                    </a>
                 </div>
             </section>
 
@@ -277,11 +268,10 @@
 
         <footer class="site-footer">
             <div class="footer-content">
-                <p><strong>Disclaimer:</strong> Rishabh Jha and Risham Capital provide access to private market
-                    opportunities and facilitate investor participation.
-                    Investments in unlisted and private market securities involve risks,
-                    and investors are encouraged to conduct independent due diligence before making investment
-                    decisions.</p>
+                <p><strong>Disclaimer:</strong> Risham Capital acts as a facilitator and does not provide investment advice unless
+                     otherwise specified under applicable regulations. 
+                    Investments in private market securities are subject to market risks and may not be suitable for all investors.
+                    .</p>
                 <p class="copyright">&copy; 2026 Risham Capital. All rights reserved.</p>
             </div>
         </footer>
@@ -298,8 +288,11 @@
     </div>
 
     <div id="chatbot" class="chatbot">
-        <button id="chatbot-toggle" class="chatbot-toggle" type="button" aria-expanded="false">
-            <i class="fas fa-comments"></i>
+        <button id="chatbot-toggle" class="chatbot-toggle" type="button" aria-expanded="false" aria-label="Open chat assistant">
+            <span class="chatbot-icon-core" aria-hidden="true">
+                <i class="fas fa-robot"></i>
+                <span class="chatbot-icon-dot"></span>
+            </span>
             <span>Ask Risham AI</span>
         </button>
         <div id="chatbot-panel" class="chatbot-panel" hidden>

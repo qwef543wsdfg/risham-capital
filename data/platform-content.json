@@ -33,6 +33,8 @@
       "companyName": "Company A",
       "type": "Pre-IPO",
       "sector": "Fintech",
+      "price": "₹25L",
+      "rate": "18% - 24%",
       "minimumInvestment": "₹25L",
       "overview": "Company A is a late-stage fintech platform building a strong distribution engine across lending, embedded finance, and enterprise partnerships.",
       "businessModel": "Revenue is generated through transaction fees, SaaS integrations, enterprise contracts, and lending-linked platform monetization.",
@@ -60,6 +62,8 @@
       "companyName": "Company B",
       "type": "Private Equity",
       "sector": "Manufacturing",
+      "price": "₹50L",
+      "rate": "16% - 22%",
       "minimumInvestment": "₹50L",
       "overview": "Company B operates in industrial manufacturing and is positioned to benefit from India's capex cycle and supply-chain diversification.",
       "businessModel": "The business earns through B2B industrial contracts, recurring order books, and long-term customer relationships.",
@@ -87,6 +91,8 @@
       "companyName": "Green Alpha Opportunities Fund",
       "type": "AIF Category 1",
       "sector": "Climate & Innovation",
+      "price": "₹1Cr",
+      "rate": "14% - 20%",
       "minimumInvestment": "₹1Cr",
       "overview": "AIF focused on early-growth climate, sustainability, and innovation-led Indian businesses.",
       "businessModel": "The fund constructs a diversified portfolio across venture and growth-stage businesses operating in sustainability-linked sectors.",
@@ -245,18 +251,24 @@
     {
       "slug": "deal-fintech-secondary",
       "title": "Fintech Secondary Transaction",
+      "price": "₹25L",
+      "rate": "18% - 24%",
       "summary": "Structured investor access into a high-growth fintech name through a selective secondary window.",
       "details": "This transaction focused on disciplined entry pricing, documentation quality, and a clear investor communication process."
     },
     {
       "slug": "deal-consumer-growth",
       "title": "Consumer Growth Allocation",
+      "price": "₹35L",
+      "rate": "16% - 22%",
       "summary": "Curated exposure to a fast-growing consumer brand with institutional traction.",
       "details": "The deal centered on brand moat, repeat customer economics, and long-term scale potential."
     },
     {
       "slug": "deal-fundraise-advisory",
       "title": "Growth Capital Fundraise",
+      "price": "₹50L",
+      "rate": "15% - 20%",
       "summary": "Fundraising support for a scaling business preparing for strategic investor conversations.",
       "details": "The assignment covered positioning, investor material support, and network introductions."
     }

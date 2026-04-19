@@ -14,6 +14,8 @@ const sectionConfigs = {
       ["companyName", "Company Name", "text"],
       ["type", "Type", "text"],
       ["sector", "Sector", "text"],
+      ["price", "Price (₹)", "text"],
+      ["rate", "Rate / Expected Return (%)", "text"],
       ["minimumInvestment", "Minimum Investment", "text"],
       ["overview", "Overview", "textarea"],
       ["businessModel", "Business Model", "textarea"],
@@ -59,6 +61,8 @@ const sectionConfigs = {
     fields: [
       ["slug", "Slug", "text"],
       ["title", "Company Name", "text"],
+      ["price", "Price (₹)", "text"],
+      ["rate", "Rate / Expected Return (%)", "text"],
       ["summary", "Summary", "textarea"],
       ["details", "Details", "textarea"],
       ["documentsLabel", "Documents Label", "text"],
@@ -196,7 +200,7 @@ function verifyAdminPasscode(passcode) {
 }
 
 function isAuthenticated() {
-  return sessionStorage.getItem(AUTH_KEY) === "true";
+  return localStorage.getItem(AUTH_KEY) === "true";
 }
 
 function showAdmin() {
@@ -214,6 +218,15 @@ function createField(key, label, type, value) {
   const input = type === "textarea" ? document.createElement("textarea") : document.createElement("input");
   if (type !== "textarea") input.type = type;
   input.value = displayFieldValue(key, value);
+
+  if (key === "price") {
+    input.placeholder = "Example: ₹25L";
+  }
+
+  if (key === "rate") {
+    input.placeholder = "Example: 18% - 24%";
+  }
+
   input.dataset.field = key;
   field.innerHTML = `<label>${label}</label>`;
   field.appendChild(input);
@@ -336,7 +349,7 @@ document.querySelector("#export-admin-data")?.addEventListener("click", () => do
 document.querySelector("#import-admin-data")?.addEventListener("click", () => importFileInput.click());
 document.querySelector("#reset-admin-data")?.addEventListener("click", resetData);
 document.querySelector("#logout-admin")?.addEventListener("click", () => {
-  sessionStorage.removeItem(AUTH_KEY);
+  localStorage.removeItem(AUTH_KEY);
   hideAdmin();
   setStatus("Admin locked.", "");
 });
@@ -360,7 +373,7 @@ adminLoginForm?.addEventListener("submit", (event) => {
 
   try {
     verifyAdminPasscode(passcode);
-    sessionStorage.setItem(AUTH_KEY, "true");
+    localStorage.setItem(AUTH_KEY, "true");
     showAdmin();
     adminPasscodeInput.value = "";
     setLoginStatus("");

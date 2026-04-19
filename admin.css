@@ -305,10 +305,37 @@ h2 {
     padding: 18px;
   }
 
+  h1 {
+    font-size: 1.55rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  h3 {
+    font-size: 1.08rem;
+  }
+
   .admin-panel,
   .edit-card,
   .admin-lock-card {
     border-radius: 18px;
+  }
+
+  .admin-panel,
+  .edit-card,
+  .admin-lock-card {
+    padding: 16px;
+  }
+
+  .primary-btn,
+  .ghost-btn,
+  .small-btn,
+  .remove-btn,
+  .admin-login-form input {
+    min-height: 44px;
+    font-size: 0.94rem;
   }
 
   .panel-head,

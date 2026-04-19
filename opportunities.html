@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opportunities | Risham Capital</title>
+    <meta name="description" content="Choose the investment opportunity view at Risham Capital: companies we work with and other market opportunities.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#07111f">
+    <link rel="canonical" href="https://rishamcapital.com/opportunities.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Opportunities | Risham Capital">
+    <meta property="og:description" content="Explore opportunities through two clear sections for better visibility.">
+    <meta property="og:url" content="https://rishamcapital.com/opportunities.html">
+    <meta property="og:image" content="https://rishamcapital.com/assets/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="site-shell">
+        <header class="topbar">
+            <div class="brand">
+                <a href="index.html" style="display: flex; align-items: center; gap: 14px; text-decoration: none;">
+                    <img src="assets/logo.png" alt="Risham Capital logo" class="brand-logo">
+                    <div>
+                        <span class="brand-label">Risham Capital</span>
+                        <span class="brand-subtitle">Private Markets Desk</span>
+                    </div>
+                </a>
+            </div>
+
+            <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-controls="nav-menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <div class="nav-menu" id="nav-menu" aria-label="Mobile navigation panel">
+                <nav class="topnav" aria-label="Primary navigation">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="opportunities.html" style="color: var(--text);">Opportunities</a>
+                    <a href="index.html#services">Services</a>
+                    <a href="index.html#insights">Blogs</a>
+                    <a href="index.html#trust">Trust</a>
+                    <a href="index.html#contact">Contact</a>
+                </nav>
+
+                <div class="topbar-actions">
+                    <button id="theme-toggle" class="icon-btn theme-toggle-btn" aria-label="Switch to light mode" aria-pressed="false">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <a class="ghost-btn" href="index.html#insights">Read Blogs</a>
+                    <a class="ghost-btn" href="admin.html">Admin Panel</a>
+                    <a class="primary-btn" href="https://wa.me/919313278950?text=Hi%2C%20I%20want%20to%20explore%20private%20market%20opportunities" target="_blank" rel="noreferrer">Talk to Advisor</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="section-block">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">Opportunities</span>
+                        <h2>Choose an Opportunity View</h2>
+                    </div>
+                    <p>Pick one option for clear visibility and a cleaner browsing experience.</p>
+                </div>
+
+                <div class="opportunity-chooser-grid">
+                    <a class="opportunity-chooser-card" href="companies-we-work-with.html">
+                        <span class="badge">Option 1</span>
+                        <h3>Companies We Work With</h3>
+                        <p>See our active and partner company coverage on a separate page.</p>
+                        <span class="link-btn" aria-hidden="true">Open Page</span>
+                    </a>
+                    <a class="opportunity-chooser-card" href="other-companies.html">
+                        <span class="badge alt">Option 2</span>
+                        <h3>Other Companies Details</h3>
+                        <p>Browse more companies and opportunities with search and type filters.</p>
+                        <span class="link-btn" aria-hidden="true">Open Page</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-content">
+                <p class="copyright">&copy; 2026 Risham Capital. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <div id="chatbot" class="chatbot">
+        <button id="chatbot-toggle" class="chatbot-toggle" type="button" aria-expanded="false" aria-label="Open chat assistant">
+            <span class="chatbot-icon-core" aria-hidden="true">
+                <i class="fas fa-robot"></i>
+                <span class="chatbot-icon-dot"></span>
+            </span>
+            <span>Ask Risham AI</span>
+        </button>
+        <div id="chatbot-panel" class="chatbot-panel" hidden>
+            <div class="chatbot-head">
+                <div>
+                    <strong>Risham AI</strong>
+                    <p>Private market assistant</p>
+                </div>
+            </div>
+            <div id="chatbot-messages" class="chatbot-messages"></div>
+            <div class="chatbot-quick-actions">
+                <button type="button" data-chat-question="What is Pre-IPO?">What is Pre-IPO?</button>
+                <button type="button" data-chat-question="Minimum investment?">Minimum investment?</button>
+                <button type="button" data-chat-question="How to invest?">How to invest?</button>
+                <button type="button" data-chat-question="Is it safe?">Is it safe?</button>
+                <button type="button" data-chat-question="How to contact?">How to contact?</button>
+            </div>
+            <form id="chatbot-form" class="chatbot-form">
+                <input id="chatbot-input" type="text" placeholder="Ask about investing..." autocomplete="off">
+                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

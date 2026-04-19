@@ -82,7 +82,16 @@ function cardTemplate({ title, subtitle, badge, badgeAlt, stats = [], meta = "",
   `;
 }
 
+function getItemPrice(item) {
+  return item.price || item.minimumInvestment || "On Request";
+}
+
+function getItemRate(item) {
+  return item.rate || item.expectedReturns || "On Request";
+}
+
 function renderHero(data) {
+  if (!heroMetrics || !data?.metrics) return;
   heroMetrics.innerHTML = data.metrics
     .map(
       (metric) => `
@@ -96,10 +105,12 @@ function renderHero(data) {
 }
 
 function renderRibbon(data) {
+  if (!trustRibbonTrack || !data?.ribbon) return;
   trustRibbonTrack.innerHTML = data.ribbon.map((item) => `<span class="ribbon-chip">${escapeHtml(item)}</span>`).join("");
 }
 
 function renderOpportunityFilter(data) {
+  if (!filterOpportunities || !data?.opportunities) return;
   const types = [...new Set(data.opportunities.map((item) => item.type))];
   filterOpportunities.innerHTML = ['<option value="all">All Types</option>']
     .concat(types.map((type) => `<option value="${escapeHtml(type)}">${escapeHtml(type)}</option>`))
@@ -116,6 +127,7 @@ function getFilteredOpportunities() {
 }
 
 function renderOpportunities() {
+  if (!opportunityGrid) return;
   const items = getFilteredOpportunities();
   const visibleItems = items.slice(0, state.opportunitiesLimit);
   
@@ -124,10 +136,10 @@ function renderOpportunities() {
         .map((item) =>
           cardTemplate({
             title: item.companyName,
-            subtitle: `${item.sector} opportunity with a minimum ticket size of ${item.minimumInvestment}.`,
+            subtitle: `${item.sector} opportunity with clear pricing and return visibility.`,
             badge: item.type,
             badgeAlt: item.sector,
-            stats: [item.minimumInvestment],
+            stats: [`Price: ${getItemPrice(item)}`, `Rate: ${getItemRate(item)}`],
             route: `opportunity/${item.slug}`,
           })
         )
@@ -148,6 +160,7 @@ function renderPortfolio() {
             title: item.title,
             subtitle: item.summary,
             badge: "Portfolio",
+            stats: [`Price: ${getItemPrice(item)}`, `Rate: ${getItemRate(item)}`],
             route: `pastDeal/${item.slug}`,
           })
         )
@@ -156,6 +169,7 @@ function renderPortfolio() {
 }
 
 function renderServices() {
+  if (!servicesGrid || !state.data?.services) return;
   servicesGrid.innerHTML = state.data.services
     .map((item) =>
       cardTemplate({
@@ -171,6 +185,7 @@ function renderServices() {
 }
 
 function renderInsights() {
+  if (!insightsGrid || !state.data?.insights) return;
   insightsGrid.innerHTML = state.data.insights
     .map((item) =>
       cardTemplate({
@@ -186,6 +201,7 @@ function renderInsights() {
 }
 
 function renderWhy() {
+  if (!whyGrid || !state.data?.whyRisham) return;
   whyGrid.innerHTML = state.data.whyRisham
     .map(
       (item, index) => `
@@ -200,6 +216,7 @@ function renderWhy() {
 }
 
 function renderTestimonial() {
+  if (!testimonialStage || !state.data?.testimonials?.length) return;
   const item = state.data.testimonials[state.testimonialIndex];
   testimonialStage.innerHTML = `
     <article class="testimonial-card">
@@ -236,16 +253,19 @@ function resolveArticleBySlug(slug) {
 }
 
 function renderOpportunityModal(item) {
+  const price = getItemPrice(item);
+  const rate = getItemRate(item);
   return `
     <div class="modal-head">
       <span class="eyebrow">${escapeHtml(item.type)}</span>
       <h2 id="modal-title">${escapeHtml(item.companyName)}</h2>
-      <p>${escapeHtml(item.sector)} | Minimum Investment ${escapeHtml(item.minimumInvestment)}</p>
+      <p>${escapeHtml(item.sector)} | Price ${escapeHtml(price)} | Rate ${escapeHtml(rate)}</p>
     </div>
     <div class="modal-grid">
       ${modalMetric("Type", item.type)}
       ${modalMetric("Sector", item.sector)}
-      ${modalMetric("Minimum Investment", item.minimumInvestment)}
+      ${modalMetric("Price", price)}
+      ${modalMetric("Rate", rate)}
     </div>
     <section class="modal-section"><h4>Company Overview</h4><p>${escapeHtml(item.overview)}</p></section>
     <section class="modal-section"><h4>Business Model</h4><p>${escapeHtml(item.businessModel)}</p></section>
@@ -321,11 +341,18 @@ function renderInsightModal(item) {
 }
 
 function renderPortfolioModal(item) {
+  const price = getItemPrice(item);
+  const rate = getItemRate(item);
   return `
     <div class="modal-head">
       <span class="eyebrow">Portfolio Company</span>
       <h2 id="modal-title">${escapeHtml(item.title)}</h2>
       <p>${escapeHtml(item.summary)}</p>
+      <p>Price ${escapeHtml(price)} | Rate ${escapeHtml(rate)}</p>
+    </div>
+    <div class="modal-grid">
+      ${modalMetric("Price", price)}
+      ${modalMetric("Rate", rate)}
     </div>
     <div class="modal-prose" style="margin-top: 18px; margin-bottom: 24px;">
       <p style="white-space: pre-wrap;">${escapeHtml(item.details)}</p>
@@ -380,13 +407,14 @@ function renderFeatureModal(item) {
       )
       .join("")}
     <div class="modal-actions">
-      <a class="primary-btn" href="#opportunities">Explore Opportunities</a>
+      <a class="primary-btn" href="opportunities.html">Explore Opportunities</a>
       <button class="ghost-btn" type="button" data-close-modal="true">Close</button>
     </div>
   `;
 }
 
 function openModal(html, route) {
+  if (!modal || !modalContent) return;
   modalContent.innerHTML = html;
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
@@ -395,6 +423,7 @@ function openModal(html, route) {
 }
 
 function closeModal() {
+  if (!modal) return;
   modal.classList.remove("open");
   modal.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
@@ -403,6 +432,7 @@ function closeModal() {
 
 function routeToModal(route) {
   if (!state.data || !route) return false;
+  if (!modal || !modalContent) return false;
 
   const [type, slug] = route.split("/");
   if (!type || !slug) return false;
@@ -468,6 +498,7 @@ function attachInteractiveRoutes() {
 }
 
 function handleHashRoute() {
+  if (!modal || !modalContent) return;
   const route = readHashRoute();
   if (!route) {
     closeModal();
@@ -480,6 +511,7 @@ function handleHashRoute() {
 }
 
 function pushChatLine(text, type) {
+  if (!chatbotMessages) return;
   const line = document.createElement("div");
   line.className = `chat-line ${type}`;
   line.textContent = text;
@@ -504,6 +536,7 @@ function debounce(fn, delay = 180) {
 }
 
 function initChatbot() {
+  if (!chatbotMessages || chatbotMessages.children.length) return;
   pushChatLine("Welcome to Risham AI. Ask about Pre-IPO, minimum investment, process, safety, or contact details.", "bot");
 }
 
@@ -604,6 +637,7 @@ modalClose?.addEventListener("click", closeModal);
 document.addEventListener("click", (event) => {
   const featureButton = event.target.closest("[data-open-feature]");
   if (featureButton) {
+    if (!state.data?.featureDetails) return;
     const feature = state.data.featureDetails[featureButton.dataset.openFeature];
     if (feature) {
       openModal(renderFeatureModal(feature), `feature/${featureButton.dataset.openFeature}`);
@@ -619,7 +653,7 @@ document.addEventListener("click", (event) => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && modal.classList.contains("open")) {
+  if (event.key === "Escape" && modal?.classList.contains("open")) {
     closeModal();
   }
 });
@@ -709,7 +743,9 @@ themeToggle?.addEventListener("click", () => {
 
 initChatbot();
 loadData().catch(() => {
-  opportunityGrid.innerHTML = '<article class="platform-card"><h3>Unable to load platform data</h3><p>Make sure the data file is available in the project.</p></article>';
+  if (opportunityGrid) {
+    opportunityGrid.innerHTML = '<article class="platform-card"><h3>Unable to load platform data</h3><p>Make sure the data file is available in the project.</p></article>';
+  }
 });
 
 // =========================================
