@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risham Capital Admin Panel</title>
+    <meta name="description" content="Admin panel for managing Risham Capital platform content.">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#07111f">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <button id="theme-toggle" class="admin-theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+        <span id="theme-toggle-text">Light</span>
+    </button>
+
+    <div id="admin-lock" class="admin-lock">
+        <div class="admin-lock-card">
+            <span class="eyebrow">Protected Access</span>
+            <h2>Admin Login</h2>
+            <p>Enter your admin passcode to edit platform content.</p>
+            <form id="admin-login-form" class="admin-login-form">
+                <input id="admin-passcode" type="password" placeholder="Enter admin passcode" autocomplete="current-password" required>
+                <button class="primary-btn" type="submit">Unlock Admin</button>
+            </form>
+            <p id="admin-login-status" class="admin-login-status" aria-live="polite"></p>
+        </div>
+    </div>
+
+    <div class="admin-shell">
+        <aside class="admin-sidebar">
+            <div>
+                <span class="eyebrow">Admin Panel</span>
+                <h1>Risham Capital CMS</h1>
+                <p>Edit market opportunities, companies you are working with, blogs, and services.</p>
+            </div>
+
+            <div class="admin-actions-stack">
+                <button id="save-admin-data" class="primary-btn" type="button">Save Changes</button>
+                <button id="export-admin-data" class="ghost-btn" type="button">Export JSON</button>
+                <button id="import-admin-data" class="ghost-btn" type="button">Import JSON</button>
+                <button id="reset-admin-data" class="ghost-btn danger" type="button">Reset to Default</button>
+                <button id="logout-admin" class="ghost-btn" type="button">Lock Admin</button>
+                <a class="ghost-btn" href="index.html">Open Website</a>
+            </div>
+
+            <div class="admin-note">
+                <strong>How this works</strong>
+                <p>Changes are stored in your browser for preview and future editing. Export JSON anytime to keep a backup or connect to backend later.</p>
+            </div>
+
+            <p id="admin-status" class="admin-status" aria-live="polite"></p>
+        </aside>
+
+        <main class="admin-main">
+            <section class="admin-panel">
+                <div class="panel-head">
+                    <h2>Hero Metrics</h2>
+                    <button class="small-btn" type="button" data-add-section="metrics">Add Metric</button>
+                </div>
+                <div id="metrics-editor" class="editor-grid"></div>
+            </section>
+
+            <section class="admin-panel">
+                <div class="panel-head">
+                    <h2>Other Market Opportunities</h2>
+                    <button class="small-btn" type="button" data-add-section="opportunities">Add Market Opportunity</button>
+                </div>
+                <div id="opportunities-editor" class="editor-stack"></div>
+            </section>
+
+            <section class="admin-panel">
+                <div class="panel-head">
+                    <h2>Services</h2>
+                    <button class="small-btn" type="button" data-add-section="services">Add Service</button>
+                </div>
+                <div id="services-editor" class="editor-stack"></div>
+            </section>
+
+            <section class="admin-panel">
+                <div class="panel-head">
+                    <h2>Blogs</h2>
+                    <button class="small-btn" type="button" data-add-section="insights">Add Blog</button>
+                </div>
+                <div id="insights-editor" class="editor-stack"></div>
+            </section>
+
+            <section class="admin-panel">
+                <div class="panel-head">
+                    <h2>Companies We Are Working With</h2>
+                    <button class="small-btn" type="button" data-add-section="pastDeals">Add Company</button>
+                </div>
+                <div id="pastDeals-editor" class="editor-stack"></div>
+            </section>
+
+            <section class="admin-panel">
+                <div class="panel-head">
+                    <h2>Experience Sectors</h2>
+                    <button class="small-btn" type="button" data-add-section="experienceSectors">Add Sector</button>
+                </div>
+                <div id="experienceSectors-editor" class="editor-stack"></div>
+            </section>
+
+            <section class="admin-panel">
+                <div class="panel-head">
+                    <h2>Testimonials</h2>
+                    <button class="small-btn" type="button" data-add-section="testimonials">Add Testimonial</button>
+                </div>
+                <div id="testimonials-editor" class="editor-stack"></div>
+            </section>
+
+            <section class="admin-panel">
+                <div class="panel-head">
+                    <h2>Why Risham</h2>
+                    <button class="small-btn" type="button" data-add-section="whyRisham">Add Item</button>
+                </div>
+                <div id="whyRisham-editor" class="editor-stack"></div>
+            </section>
+        </main>
+    </div>
+
+    <template id="simple-card-template">
+        <article class="edit-card">
+            <div class="edit-card-head">
+                <h3 class="edit-title">Item</h3>
+                <button class="remove-btn" type="button">Remove</button>
+            </div>
+            <div class="field-grid"></div>
+        </article>
+    </template>
+
+    <input id="admin-import-file" type="file" accept="application/json" hidden>
+    <script src="admin.js"></script>
+</body>
+</html>

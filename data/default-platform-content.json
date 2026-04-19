@@ -1,0 +1,347 @@
+{
+  "hero": {
+    "kicker": "Premium private market access",
+    "title": "Invest in India's best companies before they list.",
+    "subtitle": "Discover curated private market opportunities, compare investor notes, and explore sector insights in one interactive platform.",
+    "points": [
+      "Verified deal flow and documentation support",
+      "Dedicated advisory for allocation planning",
+      "Clear communication from onboarding to settlement"
+    ]
+  },
+  "metrics": [
+    { "label": "Deals executed", "value": "Rs2500 Cr+" },
+    { "label": "Network partners", "value": "200+" },
+    { "label": "Private markets", "value": "5+ years" }
+  ],
+  "opportunities": [
+    {
+      "slug": "company-a-fintech-pre-ipo",
+      "title": "Company A",
+      "company": "Company A",
+      "category": "Pre-IPO",
+      "sector": "Fintech",
+      "subtitle": "Fast-scaling digital finance business with strong recurring revenue visibility.",
+      "minimumInvestment": "Rs25L",
+      "expectedIRR": "18% - 24%",
+      "holdingPeriod": "18 - 30 months",
+      "summary": "Late-stage fintech opportunity suited for investors seeking premium private-market allocation ahead of a potential listing window.",
+      "description": "Company A has built a defensible fintech distribution engine across embedded finance and enterprise partnerships. The opportunity is positioned for investors who want exposure before a public market event.",
+      "details": [
+        { "label": "Stage", "value": "Late-stage growth" },
+        { "label": "Ticket size", "value": "Rs25L minimum" },
+        { "label": "Region", "value": "India" }
+      ],
+      "highlights": [
+        "High-quality institutional cap table",
+        "Strong sector tailwinds and scale economics",
+        "Clear route toward liquidity event"
+      ],
+      "risks": [
+        "Liquidity timing depends on market conditions",
+        "Private valuation may compress before listing"
+      ],
+      "ctaLabel": "Request detailed note"
+    },
+    {
+      "slug": "company-b-manufacturing-pre-ipo",
+      "title": "Company B",
+      "company": "Company B",
+      "category": "Pre-IPO",
+      "sector": "Manufacturing",
+      "subtitle": "Established industrial growth story with domestic demand tailwinds.",
+      "minimumInvestment": "Rs10L",
+      "expectedIRR": "16% - 22%",
+      "holdingPeriod": "12 - 24 months",
+      "summary": "A manufacturing-led private market position aligned with India's capex and supply-chain realignment story.",
+      "description": "Company B is an operating manufacturing business with strong execution capability, improving margins, and visibility into order-book growth.",
+      "details": [
+        { "label": "Stage", "value": "Pre-IPO" },
+        { "label": "Ticket size", "value": "Rs10L minimum" },
+        { "label": "Region", "value": "India" }
+      ],
+      "highlights": [
+        "Demand visibility supported by long-term contracts",
+        "Manufacturing expansion already underway",
+        "Potential valuation re-rating at listing"
+      ],
+      "risks": [
+        "Execution risk on capacity expansion",
+        "Commodity cycles may impact margins"
+      ],
+      "ctaLabel": "View opportunity details"
+    },
+    {
+      "slug": "startup-x-private-equity",
+      "title": "Startup X",
+      "company": "Startup X",
+      "category": "Private Equity",
+      "sector": "Consumer Tech",
+      "subtitle": "Growth-stage private company with high operating leverage.",
+      "minimumInvestment": "Rs50L",
+      "expectedIRR": "20% - 28%",
+      "holdingPeriod": "24 - 36 months",
+      "summary": "Private equity allocation for investors seeking higher conviction exposure to category leaders before institutional rounds tighten access.",
+      "description": "Startup X has developed a strong brand moat, improving unit economics, and a repeatable growth engine. Suitable for investors comfortable with concentrated growth allocations.",
+      "details": [
+        { "label": "Stage", "value": "Growth equity" },
+        { "label": "Ticket size", "value": "Rs50L minimum" },
+        { "label": "Region", "value": "India" }
+      ],
+      "highlights": [
+        "Institutional follow-on interest",
+        "Scalable model with strong retention",
+        "Premium brand and category leadership"
+      ],
+      "risks": [
+        "Exit timelines may extend",
+        "Consumer demand volatility can affect near-term growth"
+      ],
+      "ctaLabel": "Speak to advisor"
+    }
+  ],
+  "insights": [
+    {
+      "slug": "pre-ipo-allocation-strategy",
+      "title": "Pre-IPO Allocation Strategy",
+      "tag": "Research Note",
+      "subtitle": "How sophisticated investors structure private-market exposure before listing events.",
+      "summary": "A practical lens on evaluating cap table quality, listing runway, governance signals, and downside protection before entering pre-IPO deals.",
+      "description": "This note covers the underwriting principles used to evaluate late-stage private opportunities, including entry valuation, promoter quality, and expected liquidity pathways.",
+      "details": [
+        { "label": "Format", "value": "Research note" },
+        { "label": "Audience", "value": "HNIs and family offices" }
+      ],
+      "highlights": [
+        "Framework for entry discipline",
+        "Key diligence questions before allocation",
+        "How to compare private deals against listed alternatives"
+      ],
+      "ctaLabel": "Read summary"
+    },
+    {
+      "slug": "private-market-liquidity-timelines",
+      "title": "Private Market Liquidity and Exit Timelines",
+      "tag": "Investor Insight",
+      "subtitle": "Understanding lock-ins, liquidity windows, and realistic holding periods.",
+      "summary": "An explainer on how deal structure, holding periods, and exit timing shape investor outcomes in unlisted opportunities.",
+      "description": "This investor insight outlines common exit scenarios, secondary liquidity, strategic sales, and listing-linked liquidity windows in private markets.",
+      "highlights": [
+        "Realistic expectations for exits",
+        "How liquidity changes by deal type",
+        "Why underwriting to time matters"
+      ],
+      "ctaLabel": "Open insight"
+    },
+    {
+      "slug": "sector-watch-fintech-consumer-manufacturing",
+      "title": "Sector Watch: Fintech, Consumer, and Manufacturing",
+      "tag": "Market Outlook",
+      "subtitle": "Where founder quality and capital formation are currently strongest.",
+      "summary": "A sector-level market outlook showing where private deal flow and investor conviction are currently concentrated.",
+      "description": "The report highlights why fintech, digital consumer, and manufacturing remain high-attention themes for growth-focused private market investors.",
+      "highlights": [
+        "Sector tailwinds and valuation context",
+        "Where founder quality is strongest",
+        "Which sectors suit pre-IPO vs growth equity allocations"
+      ],
+      "ctaLabel": "Explore outlook"
+    }
+  ],
+  "services": [
+    {
+      "slug": "pre-ipo-investing",
+      "title": "Pre-IPO Investing",
+      "tag": "Investment Access",
+      "summary": "Access late-stage companies before they list with curated allocation support and documentation guidance.",
+      "description": "This offering is built for investors who want exposure before public listing, with support on opportunity evaluation, ticket sizing, and transaction execution.",
+      "highlights": [
+        "Curated opportunities",
+        "Documentation support",
+        "Advisor-led allocation planning"
+      ],
+      "ctaLabel": "See pre-IPO workflow"
+    },
+    {
+      "slug": "private-equity-investing",
+      "title": "Private Equity",
+      "tag": "Growth Capital",
+      "summary": "Invest in scalable private businesses with strong fundamentals and professional diligence support.",
+      "description": "Private equity access for investors looking at concentrated, high-conviction positions in growth-stage businesses.",
+      "highlights": [
+        "Growth-stage deal access",
+        "High-conviction curation",
+        "Institutional-style process"
+      ],
+      "ctaLabel": "Understand private equity"
+    },
+    {
+      "slug": "unlisted-shares-market",
+      "title": "Unlisted Shares",
+      "tag": "Secondary Access",
+      "summary": "Participate in select unlisted share opportunities through a guided secondary-market process.",
+      "description": "We help investors evaluate and execute transactions in high-interest unlisted businesses through a structured process.",
+      "highlights": [
+        "Guided execution support",
+        "Screened secondary opportunities",
+        "Settlement visibility"
+      ],
+      "ctaLabel": "View market access"
+    },
+    {
+      "slug": "startup-fundraising-advisory",
+      "title": "Fundraising Advisory",
+      "tag": "Founder Services",
+      "summary": "Support for startups and growth companies raising capital from aligned strategic investors.",
+      "description": "Advisory support for capital raises, investor positioning, and access to private networks.",
+      "highlights": [
+        "Investor narrative support",
+        "Capital raise positioning",
+        "Network access"
+      ],
+      "ctaLabel": "See advisory scope"
+    }
+  ],
+  "whyUs": [
+    {
+      "slug": "exclusive-deal-access",
+      "title": "Exclusive Deal Access",
+      "summary": "Curated opportunities not typically visible to retail investors.",
+      "description": "The platform is designed around select access, disciplined curation, and investor suitability rather than mass-market listings.",
+      "highlights": [
+        "Selective deal flow",
+        "Focused investor matching",
+        "High-conviction opportunities"
+      ]
+    },
+    {
+      "slug": "trusted-network",
+      "title": "Trusted Network",
+      "summary": "Relationships across founders, VCs, family offices, and private market intermediaries.",
+      "description": "Network depth helps create differentiated access and better context during opportunity evaluation.",
+      "highlights": [
+        "200+ ecosystem relationships",
+        "Experienced private-market connectivity",
+        "Execution visibility"
+      ]
+    },
+    {
+      "slug": "high-growth-focus",
+      "title": "High-Growth Focus",
+      "summary": "Targeting private businesses with durable tailwinds and clear scale narratives.",
+      "description": "We focus on sectors where founder quality, institutional appetite, and expansion potential remain strong.",
+      "highlights": [
+        "Technology and fintech",
+        "Consumer growth",
+        "Manufacturing expansion"
+      ]
+    },
+    {
+      "slug": "personalized-advisory",
+      "title": "Personalized Advisory",
+      "summary": "A human-led investment process built around ticket size, goals, and portfolio fit.",
+      "description": "Investors receive support from first conversation through transaction and post-allocation communication.",
+      "highlights": [
+        "Allocation planning",
+        "Suitability discussion",
+        "End-to-end support"
+      ]
+    }
+  ],
+  "focusAreas": [
+    {
+      "slug": "technology-focus",
+      "title": "Technology",
+      "summary": "Software, SaaS, and digital infrastructure companies with scalable growth potential.",
+      "description": "Technology remains a priority area for private-market allocation because of high operating leverage, repeatability, and category leadership opportunities."
+    },
+    {
+      "slug": "healthcare-focus",
+      "title": "Healthcare",
+      "summary": "Healthcare delivery, pharma-linked, and healthtech opportunities with durable demand.",
+      "description": "Healthcare combines long-term demand resilience with diverse business models suited to different private-market structures."
+    },
+    {
+      "slug": "fintech-focus",
+      "title": "Fintech",
+      "summary": "Payments, credit, embedded finance, and financial infrastructure growth stories.",
+      "description": "Fintech remains attractive due to ongoing digitization, distribution expansion, and institutional interest in category leaders."
+    },
+    {
+      "slug": "startup-focus",
+      "title": "Startups",
+      "summary": "Selective startup and venture-linked situations where underwriting quality matters most.",
+      "description": "Startup allocations are best suited to investors willing to take informed risk for higher upside in well-positioned businesses."
+    }
+  ],
+  "testimonials": [
+    {
+      "slug": "hni-investor-delhi",
+      "title": "HNI Investor",
+      "author": "HNI Investor",
+      "authorMeta": "Delhi NCR",
+      "summary": "Professional, responsive, and structured execution throughout the process.",
+      "quote": "Professional, responsive, and very clear on timelines and documentation. The process felt structured end-to-end.",
+      "description": "Client feedback highlighting execution quality, responsiveness, and documentation support."
+    },
+    {
+      "slug": "family-office-ahmedabad",
+      "title": "Family Office Representative",
+      "author": "Family Office Representative",
+      "authorMeta": "Ahmedabad",
+      "summary": "Strong access and a trustworthy advisory-led approach.",
+      "quote": "Great access and a trustworthy approach. The team helped with allocation planning and kept everything transparent.",
+      "description": "Client feedback emphasizing trust, clarity, and suitability-driven guidance."
+    },
+    {
+      "slug": "private-markets-client-mumbai",
+      "title": "Private Markets Client",
+      "author": "Private Markets Client",
+      "authorMeta": "Mumbai",
+      "summary": "Fast execution with proper support where it mattered.",
+      "quote": "Fast execution and proper documentation support. Exactly the kind of premium service investors expect.",
+      "description": "Client feedback focused on execution speed and communication quality."
+    }
+  ],
+  "experience": {
+    "intro": "We have worked on opportunities across high-conviction private market categories for investors looking beyond listed equities.",
+    "sectors": [
+      {
+        "slug": "fintech-and-financial-services",
+        "title": "Fintech and Financial Services",
+        "summary": "Payments, embedded finance, and financial distribution opportunities.",
+        "description": "Private market exposure across fintech-led businesses with scalable distribution and institutional relevance."
+      },
+      {
+        "slug": "consumer-and-digital-brands",
+        "title": "Consumer and Digital Brands",
+        "summary": "Category-led consumer stories with strong brand or channel advantages.",
+        "description": "Experience across consumer opportunities where growth quality, retention, and distribution are critical."
+      },
+      {
+        "slug": "manufacturing-and-industrial-growth",
+        "title": "Manufacturing and Industrial Growth",
+        "summary": "Industrial businesses linked to domestic capex and supply-chain opportunities.",
+        "description": "Coverage across businesses benefiting from domestic manufacturing growth and production-linked shifts."
+      },
+      {
+        "slug": "healthcare-and-healthtech",
+        "title": "Healthcare and Healthtech",
+        "summary": "Healthcare demand stories across service and technology-led models.",
+        "description": "Experience with healthcare opportunities that combine resilience, demand visibility, and expansion potential."
+      },
+      {
+        "slug": "saas-technology-and-startup-fundraising",
+        "title": "SaaS, Technology, and Startup Fundraising",
+        "summary": "Technology-driven businesses and founder fundraising support.",
+        "description": "Advisory and investment exposure across software, tech infrastructure, and startup fundraising situations."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to explore private market allocations?",
+    "description": "Compare live opportunities, review research, and speak with our investment desk about your ideal ticket size and sector preference.",
+    "primaryLabel": "Request a Call",
+    "secondaryLabel": "Contact on WhatsApp"
+  }
+}

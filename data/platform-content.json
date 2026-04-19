@@ -1,0 +1,338 @@
+{
+  "metrics": [
+    { "label": "Deals Evaluated", "value": "120+" },
+    { "label": "Investor Network", "value": "200+" },
+    { "label": "Years in Private Markets", "value": "5+" }
+  ],
+  "heroHighlights": [
+    {
+      "title": "Pre-IPO Window",
+      "summary": "Curated late-stage businesses approaching liquidity events or public market readiness."
+    },
+    {
+      "title": "Private Equity",
+      "summary": "Growth-stage allocations across institutional-quality businesses with strong traction."
+    },
+    {
+      "title": "AIF & PMS Access",
+      "summary": "Access portfolio-style products with professional oversight and structured exposure."
+    }
+  ],
+  "ribbon": [
+    "Pre-IPO Access",
+    "Private Equity",
+    "AIF Category 1",
+    "PMS",
+    "Fundraising",
+    "Investor Diligence",
+    "HNI Advisory"
+  ],
+  "opportunities": [
+    {
+      "slug": "company-a-fintech",
+      "companyName": "Company A",
+      "type": "Pre-IPO",
+      "sector": "Fintech",
+      "minimumInvestment": "₹25L",
+      "overview": "Company A is a late-stage fintech platform building a strong distribution engine across lending, embedded finance, and enterprise partnerships.",
+      "businessModel": "Revenue is generated through transaction fees, SaaS integrations, enterprise contracts, and lending-linked platform monetization.",
+      "financialHighlights": [
+        "Revenue CAGR of 48% over the last 3 years",
+        "Contribution margin improving quarter-on-quarter",
+        "Institutional participation in previous round"
+      ],
+      "growthStory": "The company benefits from strong sector tailwinds, rising digital adoption, and expanding enterprise channel partnerships.",
+      "riskFactors": [
+        "Regulatory shifts in fintech can affect growth pace",
+        "Pre-IPO liquidity timelines depend on market conditions",
+        "Valuation sensitivity before listing"
+      ],
+      "whyInvest": [
+        "Strong cap table and credible management",
+        "Visible scale economics",
+        "Potential listing-led value discovery"
+      ],
+      "documentsLabel": "Company A investment note.pdf",
+      "ctaText": "Talk to Advisor"
+    },
+    {
+      "slug": "company-b-manufacturing",
+      "companyName": "Company B",
+      "type": "Private Equity",
+      "sector": "Manufacturing",
+      "minimumInvestment": "₹50L",
+      "overview": "Company B operates in industrial manufacturing and is positioned to benefit from India's capex cycle and supply-chain diversification.",
+      "businessModel": "The business earns through B2B industrial contracts, recurring order books, and long-term customer relationships.",
+      "financialHighlights": [
+        "Healthy EBITDA profile with rising operating leverage",
+        "Stable order pipeline from institutional customers",
+        "Capacity expansion already funded"
+      ],
+      "growthStory": "Manufacturing demand tailwinds and local capacity buildout create a strong runway for expansion and valuation re-rating.",
+      "riskFactors": [
+        "Execution risk on plant expansion",
+        "Commodity price volatility",
+        "Macroeconomic slowdown could affect order conversion"
+      ],
+      "whyInvest": [
+        "Defensive industrial growth theme",
+        "Scalable production capability",
+        "Potential strategic investor interest"
+      ],
+      "documentsLabel": "Company B diligence room.pdf",
+      "ctaText": "Talk to Advisor"
+    },
+    {
+      "slug": "green-alpha-aif",
+      "companyName": "Green Alpha Opportunities Fund",
+      "type": "AIF Category 1",
+      "sector": "Climate & Innovation",
+      "minimumInvestment": "₹1Cr",
+      "overview": "AIF focused on early-growth climate, sustainability, and innovation-led Indian businesses.",
+      "businessModel": "The fund constructs a diversified portfolio across venture and growth-stage businesses operating in sustainability-linked sectors.",
+      "financialHighlights": [
+        "Portfolio construction led by specialist fund managers",
+        "Diversified exposure across multiple companies",
+        "Structured governance and reporting"
+      ],
+      "growthStory": "Climate and innovation capital pools are growing rapidly, supported by policy, enterprise demand, and technology adoption.",
+      "riskFactors": [
+        "Longer fund lock-in structure",
+        "Portfolio company execution risk",
+        "Fund returns depend on successful exits"
+      ],
+      "whyInvest": [
+        "Diversified private market exposure",
+        "Thematic future-facing allocation",
+        "Institutional investment discipline"
+      ],
+      "documentsLabel": "Green Alpha AIF placement memo.pdf",
+      "ctaText": "Talk to Advisor"
+    }
+  ],
+  "services": [
+    {
+      "slug": "service-pre-ipo",
+      "title": "Pre-IPO",
+      "icon": "fa-rocket",
+      "whatIsThis": "Pre-IPO investing gives investors access to companies before they get listed on public exchanges.",
+      "howItWorks": "You invest in select unlisted companies through a structured transaction before liquidity events or listing windows.",
+      "minimumInvestment": "₹10L - ₹25L",
+      "riskLevel": "Moderate to High",
+      "expectedReturns": "15% - 30%+",
+      "whoShouldInvest": "HNIs and investors comfortable with private market holding periods.",
+      "process": [
+        "Review opportunity note",
+        "Discuss suitability with advisor",
+        "Complete documentation",
+        "Execute allocation and settlement"
+      ]
+    },
+    {
+      "slug": "service-private-equity",
+      "title": "Private Equity",
+      "icon": "fa-building",
+      "whatIsThis": "Private Equity provides access to growth-stage businesses before mainstream investor participation.",
+      "howItWorks": "Investors allocate capital into businesses with institutional traction and strong operating leverage.",
+      "minimumInvestment": "₹50L+",
+      "riskLevel": "High",
+      "expectedReturns": "18% - 35%",
+      "whoShouldInvest": "Investors seeking higher upside and willing to underwrite business and liquidity risk.",
+      "process": [
+        "Assess business and sector fit",
+        "Review diligence summary",
+        "Align on allocation",
+        "Execute transaction with support"
+      ]
+    },
+    {
+      "slug": "service-aif",
+      "title": "AIF Category 1",
+      "icon": "fa-layer-group",
+      "whatIsThis": "AIF Category 1 funds invest in early-stage, socially or economically desirable sectors under a pooled vehicle.",
+      "howItWorks": "Capital is committed into a managed fund structure which invests across multiple portfolio companies.",
+      "minimumInvestment": "₹1Cr",
+      "riskLevel": "Moderate to High",
+      "expectedReturns": "14% - 24%",
+      "whoShouldInvest": "Investors who want manager-led diversification in private markets.",
+      "process": [
+        "Review fund strategy",
+        "Understand tenure and lock-in",
+        "Complete KYC and subscription",
+        "Track periodic reports"
+      ]
+    },
+    {
+      "slug": "service-pms",
+      "title": "PMS",
+      "icon": "fa-chart-line",
+      "whatIsThis": "Portfolio Management Services offer professionally managed public and thematic portfolios.",
+      "howItWorks": "Capital is managed by a licensed portfolio manager with a defined strategy and reporting structure.",
+      "minimumInvestment": "₹50L",
+      "riskLevel": "Moderate",
+      "expectedReturns": "12% - 20%",
+      "whoShouldInvest": "Investors looking for managed market exposure with higher personalization than mutual funds.",
+      "process": [
+        "Strategy selection",
+        "Risk profile matching",
+        "Portfolio onboarding",
+        "Periodic review and reporting"
+      ]
+    },
+    {
+      "slug": "service-fundraising",
+      "title": "Fundraising",
+      "icon": "fa-hand-holding-dollar",
+      "whatIsThis": "Fundraising advisory helps founders and businesses raise capital from private networks and investors.",
+      "howItWorks": "We help shape the investor narrative, positioning, and introductions across our network.",
+      "minimumInvestment": "Case-based",
+      "riskLevel": "Advisory",
+      "expectedReturns": "Strategic capital outcome",
+      "whoShouldInvest": "Founders, growth-stage businesses, and companies seeking strategic capital.",
+      "process": [
+        "Define raise thesis",
+        "Prepare pitch and data room",
+        "Investor outreach",
+        "Negotiate and close"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "slug": "insight-pre-ipo-allocation",
+      "title": "How HNIs Should Think About Pre-IPO Allocation",
+      "category": "Pre-IPO",
+      "summary": "A framework for evaluating timing, liquidity, valuation comfort, and cap table quality before investing.",
+      "author": "Risham Capital Research Desk",
+      "date": "April 18, 2026",
+      "content": [
+        "Pre-IPO allocation is not just about chasing listing excitement. It is about understanding entry price, business durability, and expected holding period.",
+        "Smart investors compare the quality of the business, path to liquidity, governance profile, and downside if timelines slip.",
+        "A disciplined allocation framework includes valuation sensitivity, promoter quality, and scenario planning for both listing and delayed liquidity."
+      ],
+      "related": ["insight-private-markets-risk", "insight-aif-vs-pms"]
+    },
+    {
+      "slug": "insight-private-markets-risk",
+      "title": "Private Market Risk: What Investors Ignore Too Often",
+      "category": "Private Equity",
+      "summary": "The biggest overlooked factors in private market investing are liquidity, execution quality, and exit concentration.",
+      "author": "Risham Capital Research Desk",
+      "date": "April 12, 2026",
+      "content": [
+        "Investors often focus only on upside and underestimate liquidity timelines, governance variation, and concentration risk in private deals.",
+        "Private markets reward informed patience, but only when underwriting discipline is strong and the business has visible strategic pathways.",
+        "Risk-adjusted thinking matters more than headline upside."
+      ],
+      "related": ["insight-pre-ipo-allocation", "insight-aif-vs-pms"]
+    },
+    {
+      "slug": "insight-aif-vs-pms",
+      "title": "AIF Category 1 vs PMS: Which Is Better for HNIs?",
+      "category": "Portfolio Strategy",
+      "summary": "A side-by-side guide to understanding manager style, liquidity, portfolio construction, and suitability.",
+      "author": "Risham Capital Research Desk",
+      "date": "April 5, 2026",
+      "content": [
+        "AIFs usually offer pooled private-market exposure while PMS offers managed listed-market strategies with more visibility and faster liquidity.",
+        "Your choice should depend on time horizon, risk appetite, and the role of the allocation inside your overall portfolio.",
+        "For many HNIs, AIF and PMS can complement each other rather than compete."
+      ],
+      "related": ["insight-private-markets-risk", "insight-pre-ipo-allocation"]
+    }
+  ],
+  "pastDeals": [
+    {
+      "slug": "deal-fintech-secondary",
+      "title": "Fintech Secondary Transaction",
+      "summary": "Structured investor access into a high-growth fintech name through a selective secondary window.",
+      "details": "This transaction focused on disciplined entry pricing, documentation quality, and a clear investor communication process."
+    },
+    {
+      "slug": "deal-consumer-growth",
+      "title": "Consumer Growth Allocation",
+      "summary": "Curated exposure to a fast-growing consumer brand with institutional traction.",
+      "details": "The deal centered on brand moat, repeat customer economics, and long-term scale potential."
+    },
+    {
+      "slug": "deal-fundraise-advisory",
+      "title": "Growth Capital Fundraise",
+      "summary": "Fundraising support for a scaling business preparing for strategic investor conversations.",
+      "details": "The assignment covered positioning, investor material support, and network introductions."
+    }
+  ],
+  "experienceSectors": [
+    {
+      "slug": "sector-fintech",
+      "title": "Fintech",
+      "summary": "Payments, lending, infrastructure, and embedded finance opportunities."
+    },
+    {
+      "slug": "sector-manufacturing",
+      "title": "Manufacturing",
+      "summary": "Industrial growth and domestic capex-linked businesses."
+    },
+    {
+      "slug": "sector-consumer",
+      "title": "Consumer",
+      "summary": "Digital-first brands and consumer growth stories."
+    },
+    {
+      "slug": "sector-climate",
+      "title": "Climate & Innovation",
+      "summary": "Future-facing sustainability and innovation-led allocations."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Family Office Representative",
+      "location": "Ahmedabad",
+      "quote": "The platform experience feels structured and premium. The team is clear on suitability, process, and documentation."
+    },
+    {
+      "name": "HNI Investor",
+      "location": "Delhi NCR",
+      "quote": "We liked the clarity around risk, allocation fit, and the quality of diligence before every transaction."
+    },
+    {
+      "name": "Private Markets Client",
+      "location": "Mumbai",
+      "quote": "Risham Capital brings a sharper and more trustworthy approach than generic deal-distribution channels."
+    }
+  ],
+  "whyRisham": [
+    {
+      "title": "Curated access",
+      "summary": "Focused deal flow instead of cluttered marketplace noise."
+    },
+    {
+      "title": "Investor-first diligence",
+      "summary": "Clear communication around business quality, risk, and timelines."
+    },
+    {
+      "title": "Premium advisory support",
+      "summary": "Support across evaluation, allocation, and execution."
+    }
+  ],
+  "featureDetails": {
+    "about-platform": {
+      "title": "How the Platform Works",
+      "category": "Platform Overview",
+      "description": "Risham Capital is structured like a premium investment platform where each opportunity, service, and insight opens into a deeper decision-support layer.",
+      "sections": [
+        {
+          "heading": "Explore",
+          "items": ["Browse live private market opportunities", "Compare by type, sector, and investment size", "Open structured detail views"]
+        },
+        {
+          "heading": "Evaluate",
+          "items": ["Review growth story and risk factors", "Understand process and investor suitability", "Access placeholder document sections for diligence"]
+        },
+        {
+          "heading": "Connect",
+          "items": ["Talk to advisor via WhatsApp", "Submit interest form", "Use insights and service pages to understand fit"]
+        }
+      ]
+    }
+  }
+}
